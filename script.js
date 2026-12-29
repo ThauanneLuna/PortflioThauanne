@@ -49,7 +49,7 @@
 
   var PROJECTS = [
     {
-      title: "Thau Luna Studio", kind: "Marca autoral", category: "Marca própria · Identidade visual e presença digital",
+      title: "Thau Luna Studio", role: "Fundadora, responsável pela identidade visual e pelo branding.", challenges: "A confirmar.", improvements: "Evolução da marca de acessórios para estúdio criativo.", kind: "Marca autoral", category: "Marca própria · Identidade visual e presença digital",
       categories: ["Design gráfico", "Desenvolvimento web", "Produtos personalizados", "Autorais & editoriais"],
       tags: ["Marca própria", "Identidade visual", "Presença digital"], image: "assets/img/project-thau-luna.png",
       href: "https://thauanneluna.github.io/siteinstitucionalthau/",
@@ -65,10 +65,10 @@
       highlights: ["Construção e evolução da identidade visual", "Posicionamento e comunicação da marca", "Integração entre criatividade, design e empreendedorismo", "Presença digital e desenvolvimento da marca"]
     },
     {
-      title: "Luna's Library", kind: "Projeto autoral", category: "Projeto autoral · Plataforma digital e publicação editorial",
+      title: "Luna's Library", role: "Projeto autoral: identidade visual, interface e funcionalidades.", challenges: "A confirmar.", improvements: "A confirmar.", kind: "Projeto autoral", category: "Projeto autoral · Plataforma digital e publicação editorial",
       categories: ["Desenvolvimento web", "Autorais & editoriais"],
       tags: ["Plataforma digital", "Literatura", "Supabase"], image: "assets/img/project-lunas-library.webp",
-      status: "Em breve",
+      status: "Em desenvolvimento",
       summary: "Plataforma digital independente dedicada à literatura, à leitura e à publicação de livros digitais. Nasce como extensão da Thau Luna Studio, mas com identidade própria.",
       tools: "HTML, CSS, JavaScript e Supabase.",
       objective: "Criar um espaço onde leitores possam descobrir, ler e organizar livros digitais, e onde histórias possam ser publicadas e compartilhadas em um ambiente acolhedor.",
@@ -76,10 +76,15 @@
       planning: "Organização das principais áreas da plataforma — catálogo, leitura, estante pessoal e comunidade — e do caminho do leitor entre elas.",
       process: "Desenvolvimento de uma identidade própria, representada pela lua e pelo livro aberto, e de uma interface pensada para tornar a leitura confortável e convidativa.",
       development: "Construção da interface com HTML, CSS e JavaScript e uso do Supabase para autenticação e organização dos dados dos usuários.",
-      result: "Plataforma em fase de preparação para lançamento, com catálogo, leitura por capítulos, estante pessoal, comunidade e experiências interativas.",
+      result: "Em desenvolvimento, ainda sem lançamento. Escopo do projeto (estágio de cada item a confirmar): catálogo, leitura por capítulos, estante pessoal, comunidade e experiências interativas.",
       learnings: "O projeto ampliou minha experiência com aplicações web mais completas, envolvendo contas de usuário, dados e uma experiência de uso contínua.",
       highlights: ["Catálogo e busca de livros", "Leitura digital por capítulos", "Minha Estante", "Comunidade", "Quizzes e experiências interativas", "Autenticação e organização dos usuários", "Experiência e interface do leitor"]
     },
+    { title: "Alya", role: "Projeto autoral de assistente virtual pessoal.", challenges: "A confirmar.", improvements: "A confirmar.", kind: "Projeto autoral", category: "Assistente virtual · Interface e IA", status: "Em desenvolvimento",
+ categories: ["Desenvolvimento web","Autorais & editoriais"], tags: ["IA","Texto e voz","Interface"], image: "assets/img/project-alya.svg",
+ summary: "Assistente virtual pessoal em desenvolvimento, pensada para interação por texto e voz com integração de IA.", tools: "Ferramentas de IA no desenvolvimento (lista específica a confirmar).",
+ objective: "Criar uma assistente pessoal com uma experiência de conversa simples por texto e voz.", context: "A confirmar.", planning: "Planejamento da interface e da experiência de interação.",
+ process: "Desenvolvimento assistido por inteligência artificial.", development: "Em andamento: interface, texto, voz e integração com IA.", result: "Ainda não finalizada.", learnings: "A confirmar.", highlights: [] },
     {
       title: "Vasconcelos Group", kind: "Projeto conceitual", category: "Projeto web · Empresa fictícia",
       categories: ["Desenvolvimento web"],
@@ -489,7 +494,7 @@
       ["Processo criativo", p.process],
       ["Desenvolvimento", p.development],
       ["Resultado final", p.result],
-      ["Aprendizados", p.learnings]
+      ["Aprendizados", p.learnings], ["Minha participação", p.role || "A confirmar."], ["Dificuldades", p.challenges || "A confirmar."], ["Melhorias realizadas", p.improvements || "A confirmar."]
     ];
     var detailItems = details.filter(function (d) { return d[1]; }).map(function (d) {
       return '<div class="dd-detail"><h4>' + esc(d[0]) + "</h4><p>" + esc(d[1]) + "</p></div>";
