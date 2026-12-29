@@ -80,7 +80,7 @@
       learnings: "O projeto ampliou minha experiência com aplicações web mais completas, envolvendo contas de usuário, dados e uma experiência de uso contínua.",
       highlights: ["Interface da biblioteca", "Login com Google", "Leitura dos títulos disponíveis", "Integração com Supabase"]
     },
-    { title: "Alya", gallery: ["assets/img/alya-inicio.webp","assets/img/alya-menu.webp"], role: "Projeto autoral de assistente virtual pessoal.", challenges: "O histórico de conversas ainda não persiste corretamente após recarregar a página.", improvements: "", kind: "Projeto autoral", category: "Assistente virtual · Interface e IA", status: "Em desenvolvimento",
+    { title: "Alya", gallery: ["assets/img/alya-inicio.webp"], role: "Projeto autoral de assistente virtual pessoal.", challenges: "O histórico de conversas ainda não persiste corretamente após recarregar a página.", improvements: "", kind: "Projeto autoral", category: "Assistente virtual · Interface e IA", status: "Em desenvolvimento",
  categories: ["Desenvolvimento web","Autorais & editoriais"], tags: ["Groq", "ElevenLabs", "Texto e voz"], href: "https://thauanneluna.github.io/Alya-Assistente-Virtual/", image: "assets/img/project-alya.webp",
  summary: "Assistente virtual pessoal em desenvolvimento, pensada para interação por texto e voz com integração de IA.", tools: "Groq (IA), ElevenLabs (síntese de voz) e ferramentas de IA no desenvolvimento.",
  objective: "Criar uma assistente pessoal com uma experiência de conversa simples por texto e voz.", context: "", planning: "Planejamento da interface e da experiência de interação.",
@@ -517,7 +517,7 @@
       ? '<a class="dd-visit" href="' + esc(p.href) + '" target="_blank" rel="noopener noreferrer">Visitar projeto ' + icon("arrow-up-right") + "</a>"
       : '<p class="dd-nolink">' + esc(p.status ? p.status + " — ainda sem link público." : "Ainda sem link público.") + "</p>";
 
-    var shots = (p.gallery || []).map(function (src) { return '<img src="' + src + '" alt="Tela da ' + esc(p.title) + '" loading="lazy" style="width:48%;border-radius:12px">'; }).join("");
+    var shots = (p.gallery || []).map(function (src) { return '<img src="' + src + '" alt="Tela da ' + esc(p.title) + '" loading="lazy" style="width:100%;border-radius:12px">'; }).join("");
     if (shots) highlights += '<div style="display:flex;justify-content:space-between;margin:1.5rem 0">' + shots + "</div>";
     return '<img class="dialog-cover" src="' + esc(p.image) + '" alt="' + esc(p.title) + '">' +
       '<div class="dialog-content">' +
