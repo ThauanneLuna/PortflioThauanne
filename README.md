@@ -129,29 +129,6 @@ Surgiu a partir da Thau Luna Acessórios e evoluiu para um estúdio que conecta 
 
 ---
 
-📚 Luna's Library
-
-Projeto autoral · Plataforma digital e publicação editorial
-
-Plataforma independente dedicada à literatura, leitura digital e descoberta de livros.
-
-Um projeto que une desenvolvimento web, experiência do usuário, identidade visual e storytelling.
-
-Áreas exploradas:
-
-- Desenvolvimento Front-end
-- Interface e experiência do usuário
-- Catálogo e busca de livros
-- Leitura digital
-- Autenticação e integração com Supabase
-- Recursos interativos e comunidade
-
-🌐 "Acessar o projeto" (https://thauanneluna.github.io/Lunas_Library/)
-
-📸 "Instagram" (https://www.instagram.com/lunaslibraryapp/)
-
----
-
 🏢 Vasconcelos Group
 
 Projeto conceitual · Site institucional
