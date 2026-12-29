@@ -49,9 +49,9 @@
 
   var PROJECTS = [
     {
-      title: "Thau Luna Studio", role: "Fundadora, responsável pela identidade visual e pelo branding.", challenges: "A confirmar.", improvements: "Evolução da marca de acessórios para estúdio criativo.", kind: "Marca autoral", category: "Marca própria · Identidade visual e presença digital",
+      title: "Thau Luna Studio", role: "Fundadora, responsável pela identidade visual e pelo branding.", challenges: "", improvements: "Evolução da marca de acessórios para estúdio criativo.", kind: "Marca autoral", category: "Marca própria · Identidade visual e presença digital",
       categories: ["Design gráfico", "Desenvolvimento web", "Produtos personalizados", "Autorais & editoriais"],
-      tags: ["Marca própria", "Identidade visual", "Presença digital"], image: "assets/img/project-thau-luna.png",
+      tags: ["Marca própria", "Identidade visual", "Presença digital"], image: "assets/img/project-thau-luna.webp",
       href: "https://thauanneluna.github.io/siteinstitucionalthau/",
       summary: "Minha marca autoral, em constante evolução. Nasceu da Thau Luna Acessórios e hoje reúne design gráfico, identidade visual, produtos personalizados, acessórios, desenvolvimento web e soluções digitais.",
       tools: "HTML e CSS no site publicado. Demais ferramentas de criação variam conforme cada peça da marca.",
@@ -65,30 +65,30 @@
       highlights: ["Construção e evolução da identidade visual", "Posicionamento e comunicação da marca", "Integração entre criatividade, design e empreendedorismo", "Presença digital e desenvolvimento da marca"]
     },
     {
-      title: "Luna's Library", role: "Projeto autoral: identidade visual, interface e funcionalidades.", challenges: "A confirmar.", improvements: "A confirmar.", kind: "Projeto autoral", category: "Projeto autoral · Plataforma digital e publicação editorial",
+      title: "Luna's Library", role: "Projeto autoral: identidade visual, interface e funcionalidades.", challenges: "O login com Google precisou de ajustes no Supabase.", improvements: "Login com Google funcionando após os ajustes.", kind: "Projeto autoral", category: "Projeto autoral · Plataforma digital e publicação editorial",
       categories: ["Desenvolvimento web", "Autorais & editoriais"],
-      tags: ["Plataforma digital", "Literatura", "Supabase"], image: "assets/img/project-lunas-library.webp",
+      tags: ["Plataforma digital", "Literatura", "Supabase"], href: "https://thauanneluna.github.io/Lunas_Library/", image: "assets/img/project-lunas-library.webp",
       status: "Em desenvolvimento",
       summary: "Plataforma digital independente dedicada à literatura, à leitura e à publicação de livros digitais. Nasce como extensão da Thau Luna Studio, mas com identidade própria.",
-      tools: "HTML, CSS, JavaScript e Supabase.",
+      tools: "HTML, CSS, JavaScript e Supabase, com login pelo Google.",
       objective: "Criar um espaço onde leitores possam descobrir, ler e organizar livros digitais, e onde histórias possam ser publicadas e compartilhadas em um ambiente acolhedor.",
       context: "A Luna's Library surgiu do meu interesse por literatura e da vontade de levar a Thau Luna Studio para o universo editorial, com uma marca e uma linguagem visual próprias. A plataforma ainda não foi lançada oficialmente.",
       planning: "Organização das principais áreas da plataforma — catálogo, leitura, estante pessoal e comunidade — e do caminho do leitor entre elas.",
       process: "Desenvolvimento de uma identidade própria, representada pela lua e pelo livro aberto, e de uma interface pensada para tornar a leitura confortável e convidativa.",
-      development: "Construção da interface com HTML, CSS e JavaScript e uso do Supabase para autenticação e organização dos dados dos usuários.",
-      result: "Em desenvolvimento, ainda sem lançamento. Escopo do projeto (estágio de cada item a confirmar): catálogo, leitura por capítulos, estante pessoal, comunidade e experiências interativas.",
+      development: "Interface da biblioteca, estrutura de livros, integração com Supabase e login com Google. Tradução (PT/EN/ES) em implementação e testes; painel administrativo parcial.",
+      result: "Em desenvolvimento. Já é possível entrar com o Google e ler títulos com conteúdo cadastrado, como “Depois de Nós” e “Agora, Sobre Nós”. Compra via Pix/PicPay ainda está planejada.",
       learnings: "O projeto ampliou minha experiência com aplicações web mais completas, envolvendo contas de usuário, dados e uma experiência de uso contínua.",
-      highlights: ["Catálogo e busca de livros", "Leitura digital por capítulos", "Minha Estante", "Comunidade", "Quizzes e experiências interativas", "Autenticação e organização dos usuários", "Experiência e interface do leitor"]
+      highlights: ["Interface da biblioteca", "Login com Google", "Leitura dos títulos disponíveis", "Integração com Supabase"]
     },
-    { title: "Alya", role: "Projeto autoral de assistente virtual pessoal.", challenges: "A confirmar.", improvements: "A confirmar.", kind: "Projeto autoral", category: "Assistente virtual · Interface e IA", status: "Em desenvolvimento",
- categories: ["Desenvolvimento web","Autorais & editoriais"], tags: ["IA","Texto e voz","Interface"], image: "assets/img/project-alya.svg",
- summary: "Assistente virtual pessoal em desenvolvimento, pensada para interação por texto e voz com integração de IA.", tools: "Ferramentas de IA no desenvolvimento (lista específica a confirmar).",
- objective: "Criar uma assistente pessoal com uma experiência de conversa simples por texto e voz.", context: "A confirmar.", planning: "Planejamento da interface e da experiência de interação.",
- process: "Desenvolvimento assistido por inteligência artificial.", development: "Em andamento: interface, texto, voz e integração com IA.", result: "Ainda não finalizada.", learnings: "A confirmar.", highlights: [] },
+    { title: "Alya", gallery: ["assets/img/alya-inicio.webp","assets/img/alya-menu.webp"], role: "Projeto autoral de assistente virtual pessoal.", challenges: "O histórico de conversas ainda não persiste corretamente após recarregar a página.", improvements: "", kind: "Projeto autoral", category: "Assistente virtual · Interface e IA", status: "Em desenvolvimento",
+ categories: ["Desenvolvimento web","Autorais & editoriais"], tags: ["Groq", "ElevenLabs", "Texto e voz"], href: "https://thauanneluna.github.io/Alya-Assistente-Virtual/", image: "assets/img/project-alya.webp",
+ summary: "Assistente virtual pessoal em desenvolvimento, pensada para interação por texto e voz com integração de IA.", tools: "Groq (IA), ElevenLabs (síntese de voz) e ferramentas de IA no desenvolvimento.",
+ objective: "Criar uma assistente pessoal com uma experiência de conversa simples por texto e voz.", context: "", planning: "Planejamento da interface e da experiência de interação.",
+ process: "Desenvolvimento assistido por inteligência artificial.", development: "Interface principal, conversa por texto e voz, integração com IA e áreas de projetos e tarefas. A memória tem estrutura, mas a persistência ainda precisa de validação.", result: "Em desenvolvimento. Agenda, lembretes, notificações e criação de tarefas por voz estão pendentes.", learnings: "", highlights: ["Conversa por texto", "Interação por voz", "Respostas com IA", "Áreas de projetos e tarefas"] },
     {
       title: "Vasconcelos Group", kind: "Projeto conceitual", category: "Projeto web · Empresa fictícia",
       categories: ["Desenvolvimento web"],
-      tags: ["Site institucional", "Empresa fictícia", "Interface web"], image: "assets/img/project-vasconcelos.png",
+      tags: ["Site institucional", "Empresa fictícia", "Interface web"], image: "assets/img/project-vasconcelos.webp",
       href: "https://thauanneluna.github.io/Vasconcelos_Group/",
       summary: "Site institucional desenvolvido para uma empresa fictícia. Um projeto conceitual — não se trata de um cliente nem de uma empresa real.",
       tools: "HTML e CSS.",
@@ -104,7 +104,7 @@
     {
       title: "World Perfect Personalizados", kind: "Negócio real", category: "Projeto web · Loja existente",
       categories: ["Desenvolvimento web", "Produtos personalizados"],
-      tags: ["Página comercial", "Personalizados", "Interface web"], image: "assets/img/project-world-perfect.png",
+      tags: ["Página comercial", "Personalizados", "Interface web"], image: "assets/img/project-world-perfect.webp",
       href: "https://thauanneluna.github.io/WorldPerfect/",
       summary: "Página web desenvolvida para a World Perfect Personalizados, uma loja existente de produtos personalizados.",
       tools: "HTML e CSS.",
@@ -120,7 +120,7 @@
     {
       title: "Teen Wolf", kind: "Projeto de fã", category: "Projeto de fã · Estudo de layout e desenvolvimento web",
       categories: ["Desenvolvimento web"],
-      tags: ["HTML", "CSS", "Layout temático"], image: "assets/img/project-teen-wolf.jpg",
+      tags: ["HTML", "CSS", "Layout temático"], image: "assets/img/project-teen-wolf.webp",
       href: "https://thauanneluna.github.io/TeenWolf/",
       summary: "Site de fã inspirado no universo da série Teen Wolf. Projeto pessoal, sem caráter comercial e sem vínculo oficial com a produção da série.",
       tools: "HTML e CSS.",
@@ -494,8 +494,8 @@
       ["Processo criativo", p.process],
       ["Desenvolvimento", p.development],
       ["Resultado final", p.result],
-      ["Aprendizados", p.learnings], ["Minha participação", p.role || "A confirmar."], ["Dificuldades", p.challenges || "A confirmar."], ["Melhorias realizadas", p.improvements || "A confirmar."]
-    ];
+      ["Aprendizados", p.learnings], ["Minha participação", p.role], ["Dificuldades", p.challenges], ["Melhorias realizadas", p.improvements]
+    ].filter(function (r) { return r[1]; });
     var detailItems = details.filter(function (d) { return d[1]; }).map(function (d) {
       return '<div class="dd-detail"><h4>' + esc(d[0]) + "</h4><p>" + esc(d[1]) + "</p></div>";
     }).join("");
@@ -517,6 +517,8 @@
       ? '<a class="dd-visit" href="' + esc(p.href) + '" target="_blank" rel="noopener noreferrer">Visitar projeto ' + icon("arrow-up-right") + "</a>"
       : '<p class="dd-nolink">' + esc(p.status ? p.status + " — ainda sem link público." : "Ainda sem link público.") + "</p>";
 
+    var shots = (p.gallery || []).map(function (src) { return '<img src="' + src + '" alt="Tela da ' + esc(p.title) + '" loading="lazy" style="width:48%;border-radius:12px">'; }).join("");
+    if (shots) highlights += '<div style="display:flex;justify-content:space-between;margin:1.5rem 0">' + shots + "</div>";
     return '<img class="dialog-cover" src="' + esc(p.image) + '" alt="' + esc(p.title) + '">' +
       '<div class="dialog-content">' +
         "<div>" +
